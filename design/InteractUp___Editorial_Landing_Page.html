@@ -1,0 +1,509 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InteractUp — Start to be great.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="63765299e0be1940===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#000000',
+        'on-canvas': '#FFFFFF',
+        'surface-elevated': '#0F0F12',
+        'on-surface-elevated': '#FFFFFF',
+        'muted-gray': '#A1A1AA',
+        'wordmark-gray': '#1F2937',
+        'outline-subtle': '#27272A',
+        'electric-purple': '#8B5CF6',
+        'on-electric-purple': '#000000',
+        'electric-purple-hover': '#A078FF',
+        'warm-solar-orange': '#F59E0B',
+        'on-warm-solar-orange': '#000000',
+        'warm-solar-orange-hover': '#FFB95F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-x': '48px',
+        'page-x-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['72px', { lineHeight: '76px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-hero-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.08em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'media-hover': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'media-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased selection:bg-electric-purple selection:text-on-electric-purple">
+  <div class="min-h-screen w-full overflow-x-hidden bg-canvas text-on-canvas">
+
+    <!-- 1. Minimalist Top Navigation Bar -->
+    <header class="sticky top-0 z-50 w-full bg-canvas/85 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <!-- Left: Sleek white geometric InteractUp logo mark -->
+        <a href="#top" aria-label="InteractUp Home" class="inline-flex items-center gap-gutter-sm text-on-canvas focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-canvas rounded-sm">
+          <svg width="44" height="28" viewBox="0 0 44 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2.5"></circle>
+            <path d="M22 3C28.0751 3 33 7.92487 33 14C33 20.0751 28.0751 25 22 25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            <circle cx="14" cy="14" r="4" fill="currentColor"></circle>
+            <path d="M38 6V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+        </a>
+
+        <!-- Right: Clean horizontal nav links -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#top" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Home Lounge</span>
+          </a>
+
+          <!-- Programs Dropdown -->
+          <div class="relative">
+            <button id="programs-menu-btn" type="button" aria-expanded="false" aria-haspopup="true" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-md">Programs ▾</span>
+            </button>
+            <div id="programs-dropdown" hidden class="absolute left-0 top-full mt-gutter-md w-64 rounded-xl bg-surface-elevated p-gutter-sm shadow-2xl border border-outline-subtle">
+              <a href="#programs" class="block px-gutter-md py-gutter-sm rounded-lg font-body text-body-md text-on-surface-elevated hover:bg-outline-subtle transition-colors duration-state-change">
+                <span data-design-text-token="body-md">Speak Booth</span>
+              </a>
+              <a href="#programs" class="block px-gutter-md py-gutter-sm rounded-lg font-body text-body-md text-on-surface-elevated hover:bg-outline-subtle transition-colors duration-state-change">
+                <span data-design-text-token="body-md">Active Competitions</span>
+              </a>
+              <a href="#programs" class="block px-gutter-md py-gutter-sm rounded-lg font-body text-body-md text-on-surface-elevated hover:bg-outline-subtle transition-colors duration-state-change">
+                <span data-design-text-token="body-md">Streak Arena</span>
+              </a>
+              <a href="#programs" class="block px-gutter-md py-gutter-sm rounded-lg font-body text-body-md text-on-surface-elevated hover:bg-outline-subtle transition-colors duration-state-change">
+                <span data-design-text-token="body-md">Startup Lab</span>
+              </a>
+            </div>
+          </div>
+
+          <a href="#programs" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Competitions</span>
+          </a>
+          <a href="#pathways" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Campuses</span>
+          </a>
+          <a href="#vision" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Startup Launch</span>
+          </a>
+          <a href="#join" class="font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Join Circle</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-elevated text-on-surface-elevated hover:bg-outline-subtle transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-nav" hidden class="lg:hidden px-page-x-mobile pb-gutter-lg bg-canvas border-b border-outline-subtle">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="#top" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Home Lounge</span></a>
+          <a href="#programs" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Programs</span></a>
+          <a href="#programs" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Competitions</span></a>
+          <a href="#pathways" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Campuses</span></a>
+          <a href="#vision" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Startup Launch</span></a>
+          <a href="#join" class="font-label text-label-md text-electric-purple"><span data-design-text-token="label-md">Join Circle</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 2. Full-Bleed Cinematic Hero -->
+      <section class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x pt-gutter-sm pb-section-md">
+        <div class="relative w-full min-h-[540px] md:min-h-[640px] rounded-3xl overflow-hidden bg-surface-elevated flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAx9z2uVzQS2W07nmzrcctypkTJEUyTB5EOtVZqkoPh4bHFh9QHjiZhGaaffLQg6wS_fe0-SJvh78YhvAZrxKDwFTH-tsmYWkGsciB2foQV6RdN-k1xe5CbIMBKqVkktmLtkg5kse_cEK39czm029PeZ377TH2zpAbBkcKFGScEKqGGFAyzBlBVs6veZh9p_0tu6pfUY-zcTQIC55S5eqbvEnLH0DD-P_2NDOe87BNAmKOzgjw" alt="InteractUp national youth public speaking and leadership summit stage with warm dramatic lighting" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="add503501427626c===../../images/hero_summit.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-canvas via-canvas/40 to-transparent"></div>
+          <div class="relative z-10 w-full p-gutter-xl md:p-section-md flex flex-col gap-gutter-md max-w-3xl">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-hero" class="font-display text-display-hero-mobile md:text-display-hero text-on-canvas text-balance">Start to be great.</h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-canvas/90 text-pretty max-w-2xl">InteractUp is India&#39;s 100% free global public speaking, leadership, and live-project ecosystem — 6,000+ members across 45+ campuses.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Horizontal Showcase Row ("Programs in Motion") -->
+      <section id="programs" class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-section-md">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-canvas mb-gutter-xl">Programs in Motion</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Card 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col gap-gutter-md h-full">
+            <div class="overflow-hidden rounded-2xl bg-surface-elevated aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVZumbNTk1vs5HrtKjz7PzLL5M55g7BD4ly3_E0z81eQLY83pa4glc2gT2XLixYmLKGEUF2ltbpvJm7QwcqPoNRE-559_C8FeC_VUr8DgLIpRdYSndplGcU8upSdxNuKe1zKtUPygjXmT7936g3jF8PzDwTVIio5BxaaAtYPr4uymEHayPXRQHbxenoQVLbXihe8tgjd-eKgbtQ2_S6lKgAzwY-QX6FOKSxdwuoLw-_ZIjN04Jnt5KSDc-dG4" alt="Young Indian student speaking into a studio condenser microphone in Speak Booth" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="76b8c951f1107a26===../../images/program_speak_booth.jpg">
+            </div>
+            <header>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas text-balance">Speak Booth — Conquer Stage Fear</h3>
+            </header>
+          </article>
+
+          <!-- Card 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col gap-gutter-md h-full">
+            <div class="overflow-hidden rounded-2xl bg-surface-elevated aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxbte9Q7OlvL3PMAthgUpT9kvrvX0UXs3JeujZU_yRuw2SCX-RYzReZVVNzEuHjvZZcr2ddZJeYMygpGYBEqI8TuiLyWAfIsC0du-NapqnLp-K0z2GrnPWYFh3OUNi4uZOe1Su_UTR5JI7PM79-3F3mljSIA06aQwIqHBKiDKocdofiBNq68XfYXiBzPmoDyPRunpPsphrdxzwHzmCKL0Bpe_glKsMKZOL0SHQEnbX8uGeYKDYTSP4bJUR8kRi" alt="Young co-founders collaborating over pitch decks in Active Competitions" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="d65910fcc1d94db8===../../images/program_competitions.jpg">
+            </div>
+            <header>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas text-balance">Active Competitions — Be a Co-Founder</h3>
+            </header>
+          </article>
+
+          <!-- Card 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col gap-gutter-md h-full">
+            <div class="overflow-hidden rounded-2xl bg-surface-elevated aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQ_45u317_Znbpjm9AaRTaA9yMB_muUGZrzoI9aEdG_H3MX3DER5TJT-Ni0ccge3m_Ux944k8CfmvmtLGhizYJf1Ps8VUbfvRsQRXCFiIpTw1epG3kaWYMSeBAvi95-UCPsDvd7vXF7KmxVGvKYfV6lYV3kobps024dUw-3TdR8sf8PNhD1fVBS01d5VjAcbH77JlQ6W-m1vs_aXkFQ8MA6sEP27Rr3eSssezAiECS0Il9qp16qfXeMNSMp80F" alt="Young leader on minimalist stage during Streak Arena daily leadership challenge" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="b4a1ce64f4cbca7a===../../images/program_streak_arena.jpg">
+            </div>
+            <header>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas text-balance">Streak Arena — Daily Leadership Challenges</h3>
+            </header>
+          </article>
+
+          <!-- Card 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group flex flex-col gap-gutter-md h-full">
+            <div class="overflow-hidden rounded-2xl bg-surface-elevated aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfmHMmlmezWreT40UEf4Rb2J7CCeIIdFgLkXAzHVcijr5326k0X6b5nK5pVf6MU2vOc7qBsvvM8RTxlrFiBiVXtqsVOuWtiIRnGMllUBUtfp8To3Jb_nuMpY5jaeoXJF_707hx55h57JQZAJK-vkBLjo6qo8rhJEVxLfRC5_Zm8-EbwI7mKnmETQwbyIJAd7FH45vOyOvif-4GEOZE2NSU59_6eyjDn5-pyxSJHcMxR3Ggchs50I071ExHeYM" alt="Young founder pitching a prototype at Startup Lab" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="4fa1b80f1f7278fe===../../images/program_startup_lab.jpg">
+            </div>
+            <header>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas text-balance">Startup Lab — Pitch &amp; Build Globally</h3>
+            </header>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Monochrome Impact & Partner Strip -->
+      <section aria-label="Ecosystem Impact" class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-section-md">
+        <div class="flex flex-wrap items-center justify-center md:justify-between gap-gutter-xl py-gutter-lg">
+          <div class="flex items-center gap-gutter-sm text-on-canvas">
+            <span class="material-symbols-outlined text-on-canvas" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tabular-nums text-on-canvas">6,000+ MEMBERS</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm text-on-canvas">
+            <span class="material-symbols-outlined text-on-canvas" aria-hidden="true">account_balance</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tabular-nums text-on-canvas">45+ CAMPUSES</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm text-on-canvas">
+            <span class="material-symbols-outlined text-on-canvas" aria-hidden="true">bolt</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-canvas">LIVE PROJECTS</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm text-on-canvas">
+            <span class="material-symbols-outlined text-on-canvas" aria-hidden="true">public</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-canvas">GLOBAL MEETS</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm text-on-canvas">
+            <span class="material-symbols-outlined text-on-canvas" aria-hidden="true">rocket_launch</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-canvas">STARTUP LAB</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Full-Bleed Centered Vision Banner -->
+      <section id="vision" class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-section-md">
+        <div class="relative w-full min-h-[480px] md:min-h-[540px] rounded-3xl overflow-hidden bg-surface-elevated flex items-center justify-center text-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrACWfeD9L9gHtkrZrS62DMIqTMQxvUlJy1WvJO20QCMrx5ZhZuDaRX7FShX1zeMgvVHBqw-XMT028Cox4HTZC_Lm6XHvkd5IVfbmR9xeTQ-thokb92Ef7vAuSLe8sXs1dA9XQzzyI1JEtbXESXOd4ZL1nYmhLaenkroFCI3eIdODAECZunbiBpBocYeQVIj5dCbWzbVz3nIUi-1NKvCcqaxNEaZU-c_HoScgQb17t8rejaoZ-Ws-Q" alt="Atmospheric motion-blurred speaker crossing a warm-lit auditorium stage" class="absolute inset-0 w-full h-full object-cover blur-[2px] scale-105" data-stitch-original-src="46f283ea8da7a47d===../../images/vision_banner.jpg">
+          <div class="absolute inset-0 bg-canvas/55"></div>
+          <div class="relative z-10 px-gutter-xl py-section-md max-w-2xl mx-auto flex flex-col items-center gap-gutter-lg">
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-canvas text-balance">The vision behind the flow</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-canvas/90 text-pretty">We believe in the power of young voices to shape the future. From college campuses to boardrooms, from public speaking to live industry execution, InteractUp bridges talent and opportunity.</p>
+            <a href="#join" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-electric-purple hover:bg-electric-purple-hover text-on-electric-purple font-label text-label-md px-gutter-xl py-gutter-md rounded-full transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-canvas">
+              <span data-design-text-token="label-md">Find Your Circle →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Expanding Vertical Gallery ("Built for Every Pathway") -->
+      <section id="pathways" class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-section-lg">
+        <div class="text-center max-w-2xl mx-auto mb-section-md flex flex-col gap-gutter-sm">
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-canvas text-balance">We move with the builders</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-gray text-pretty">Dedicated pathways for every stage of your journey.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.45fr_1fr_1fr] gap-gutter-md items-stretch">
+          <!-- Pathway 1 -->
+          <article class="group relative overflow-hidden rounded-2xl bg-surface-elevated min-h-[380px] lg:min-h-[460px] flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeTtxgc4se7gLpY0UPbKUZS7f_2eafS3g7BKasCkHDZdpgBqIxkHOWGfK4SD8xeYgJ0UPL09smhayZSgY_RpwA0N2KhUUFQQtU2T08yqKfn8wSUitYdhDJ9mil-6cMF8r32y4MmAKW_pzz-7zX0FgtbQbh_iumO3g7Z-GuqnUK2xu-72NKh5WKkYrS07p-rnDlDsL5dbWW_G6mlETIdIiPnxtSOfmwN64S3a-FkmDZ9kokI7-Gg1CiLA" alt="Indian university student walking through sunlit concrete campus corridor" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="133403dbfd45ceb8===../../images/pathway_students.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-canvas/85 via-canvas/20 to-transparent"></div>
+            <div class="relative z-10 p-gutter-lg">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas">Students</h3>
+            </div>
+          </article>
+
+          <!-- Pathway 2 -->
+          <article class="group relative overflow-hidden rounded-2xl bg-surface-elevated min-h-[380px] lg:min-h-[460px] flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPtU51QdyaTELbG0TCIh5PSchLMKTWErt3xy1SCN0mDw1hMiUGyPBNXmGdyQGlWC0t97aehyPWeBHvOZaPjdc1_d76Bnj0BUdRs5mSh1spIBNwxnRKe8FMGDjpEkhg7SxXVNYRR14PpHI25nGnmCu8EgNIHW16gnZvETJACQILComcFWdb0A-d-HO_vNhHo5FhSd56m9MlFzZt-wiNhn4TfmCn7w5rk0JVZ-cYtXHHP-DADNppd0XvoS6Bzot5lA" alt="Young Indian working professional in dark smart-casual attire" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="ab70a4342f6c048e===../../images/pathway_professionals.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-canvas/85 via-canvas/20 to-transparent"></div>
+            <div class="relative z-10 p-gutter-lg">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas">Working Professionals</h3>
+            </div>
+          </article>
+
+          <!-- Pathway 3 (Center Featured / Wider) -->
+          <article class="group relative overflow-hidden rounded-2xl bg-surface-elevated min-h-[420px] lg:min-h-[460px] flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNIP1MZBPQLdsQPFUusqQqtEXPJP5eMxFlHbpdoOmgvqqn43AMd2EYuGr3hU-u05k7vcQGzWCncNQAP_s3LW6MM7hP6Y9ldBFbtWOJGvqCNnPmy6r5VpuaP4PzFhr52HBsGNHr82948fMbeGKQ7b3q_21-5XS6X4EMZxV2Xr5v95amc5gAx0gXBWSKY4oKmBNnogQ0YAFflYfw9Vxxhku5BpeCRUpDLIjqgw3XvghlC1kd0iI3ifK6zmo" alt="Packed Indian university chapter meetup with warm stage spotlights" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="5c7aa7ea1b07b59a===../../images/pathway_colleges.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-canvas/85 via-canvas/20 to-transparent"></div>
+            <div class="relative z-10 p-gutter-lg">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas">Colleges &amp; Chapters</h3>
+            </div>
+          </article>
+
+          <!-- Pathway 4 -->
+          <article class="group relative overflow-hidden rounded-2xl bg-surface-elevated min-h-[380px] lg:min-h-[460px] flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWNl5FRTZy9a-uEloXHLkfnYNA1WJX2YIgCii3b3H5PtJ-1WF8tO6RKiSx4Z5S6Vtc_Hgj4h2pvrIbKQN3qe56BM5Csp_qzt8mH_qrZg6voTXf7YpIoEhSasN1mIugo7B-wKyxse_2ljc7tC-UsfXbndTI-3NkVANzn4cnpnFS-oBQ4wYf29RAkNfMMCJfuXiv1H3s2HneCiXYJcJ4fbcy38eoRPw2uBDSYAOtje8zPL1jHo_56WXR0rg" alt="Young Indian startup builders collaborating in dark studio loft" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="3eb77513167df613===../../images/pathway_startups.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-canvas/85 via-canvas/20 to-transparent"></div>
+            <div class="relative z-10 p-gutter-lg">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas">Startups &amp; Builders</h3>
+            </div>
+          </article>
+
+          <!-- Pathway 5 -->
+          <article class="group relative overflow-hidden rounded-2xl bg-surface-elevated min-h-[380px] lg:min-h-[460px] flex items-end sm:col-span-2 lg:col-span-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2cgdwRDs-TJwTA7ET1dscyv8nFfXDPij-hwf4qhxQlF6fDb5KOTqfCgLTeC0i5g4vOk4fm7UhXMsMcHp1RlvaLnD9xN6R5WpQZ4iVklXkcqglivrKspp5LbiDqPdCr9VYXGbng1amqONZr1PeuwK14tJNpaEwEqcKLTM9BotrsaRFZXMizgXxvp9PsTBFkl6nCetgLckeSZ9HnCdFzMOnmaeER4o1QYujG0QdU-nPz_pByZIrZRwE" alt="Diverse young leaders networking at a global conference lounge" class="absolute inset-0 w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="6b99bd4ba21e0004===../../images/pathway_global.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-canvas/85 via-canvas/20 to-transparent"></div>
+            <div class="relative z-10 p-gutter-lg">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas">Global Communities</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. Community & Social Feed Row ("Seamless Community Flow") -->
+      <section id="community" class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-section-lg">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-canvas mb-gutter-xl max-w-xs text-balance">Seamless Community Flow</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Social 1: LinkedIn -->
+          <a href="#join" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-gutter-md h-full">
+            <div class="relative overflow-hidden rounded-2xl bg-surface-elevated aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDh6gJV9ItTw5kEQi4jirBKNtU2MgmMs0d7Jgw_0A-tMZQCaOTEkGWUB1XYe4n_-iUWyrnl2BwOGDv_0U4yYvpPyBDYzDAJq1WKQ83t8DZpRI78kKHsMhXFzDfwAi1FnpS10j6E3h4Xba6h1XgtiPpHqvGnD__pfm9DTCEt7iQsvg2QWrv-Flh1JhyDVu4R3or4MBpdvX16nJ6BIMriwpNo15i9OXcYhX09jM1sByZsBuiHN2h5saGt6A" alt="InteractUp LinkedIn keynote speaker announcement portrait" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="543b35d7df4f265b===../../images/social_linkedin.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-canvas/80 via-transparent to-transparent"></div>
+              <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-canvas">National Summit &#39;26 Speaker Lineup</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-canvas">LinkedIn</span>
+          </a>
+
+          <!-- Social 2: Official WhatsApp -->
+          <a href="#join" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-gutter-md h-full">
+            <div class="relative overflow-hidden rounded-2xl bg-surface-elevated aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBd1ppRgciTkCKWdwBtGW4vJYlRigLvzsD3RQJJKY_4id1pI0HS9h7gVxUXm2Cf6Ic2dI5lkiD8xzeI7JykZetoxCN5mXqHTSrPgtoE7rfhkF9xrMbNuaFXhoO6_zeTppSOo3xIr8z1A2LYxcjbBuC6VmIn6skMjaH6_pwnDUYR7OfP1nkpX5MHGsbqJEfSfkTVmWoxQCv-u0Y1Co-_EKBcfn1WlIVtrUjddWYarmVivs3_3HvKQff1rw" alt="InteractUp Official WhatsApp circle meetup discussion" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="3ae4bf298b7b8035===../../images/social_whatsapp.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-canvas/80 via-transparent to-transparent"></div>
+              <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-canvas">Circle #14 · Live Debate &amp; Pitch Night</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-canvas">Official WhatsApp</span>
+          </a>
+
+          <!-- Social 3: Instagram -->
+          <a href="#join" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-gutter-md h-full">
+            <div class="relative overflow-hidden rounded-2xl bg-surface-elevated aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8mUiKRzh19M-KckFt3Iq6Icb91Xaxe0gdhzNKE42Bbv5xT50SPaUjjZ4G1To3_6kjSzDf_msEGTHcwS8Xjo69vkdOnti4j-Xx_NDCVyuu-V4ItzSUMdmTzHoZ-jR4P_cK2srLkmwWYJ4Jv1MzqtmkkDihO8upwkVrnhTwsHIoACgasBibUEZxfB6sFPAPHAneUkDYDLzv-l1T1_13ArMi5K0Qmu25oaKj0CqRsiGqW3rm0sfx54j3CCY" alt="InteractUp Instagram editorial founder spotlight" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="f9a3ddb062828c61===../../images/social_instagram.jpg">
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-canvas">Instagram</span>
+          </a>
+
+          <!-- Social 4: Event Gallery -->
+          <a href="#join" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col gap-gutter-md h-full">
+            <div class="relative overflow-hidden rounded-2xl bg-surface-elevated aspect-[3/4]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHuxr388SrqdCz9ROC7dkm7NSKnSrfOo8TMXLUYYM-Mdz7A7S3R1r9OAtRpn_dYCw_JWB9rND4xpOePXF33kce0V8f9GfVOrO8BQvagCRS8HlwOvqmyIiqPBHWZJGdoiZ1eWZOrmg37_HDzLgOU5eLYs_c_YP6HKPU9xAf4TDe3NYmWKFDqid7kKS7kL4Avry1czecBUShigCbapEaMTNKjm6WUDSRpDr2UPKkRzhKwQLj9WdISzGM" alt="InteractUp Event Gallery finale stage spotlight" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="02cbc90ca2488796===../../images/social_gallery.jpg">
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-canvas">Event Gallery</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 8. Closing Kinetic CTA & Fanned Card Arc -->
+      <section id="join" class="pt-section-lg overflow-hidden">
+        <div class="max-w-4xl mx-auto px-page-x-mobile md:px-page-x text-center flex flex-col items-center gap-gutter-lg">
+          <!-- Small white InteractUp icon -->
+          <svg width="48" height="30" viewBox="0 0 44 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="text-on-canvas">
+            <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2.5"></circle>
+            <path d="M22 3C28.0751 3 33 7.92487 33 14C33 20.0751 28.0751 25 22 25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            <circle cx="14" cy="14" r="4" fill="currentColor"></circle>
+            <path d="M38 6V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+
+          <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-canvas text-balance max-w-lg">Ready to Move Forward?</h2>
+
+          <a href="#top" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-warm-solar-orange hover:bg-warm-solar-orange-hover text-on-warm-solar-orange font-label text-label-md px-gutter-xl py-gutter-md rounded-full transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-canvas">
+            <span data-design-text-token="label-md">Join Official WhatsApp →</span>
+          </a>
+        </div>
+
+        <!-- Fanned-out arc of 5 tilted editorial cards peeking up from bottom edge -->
+        <div class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x mt-section-md pt-gutter-xl overflow-hidden">
+          <div class="flex items-end justify-center gap-gutter-sm md:gap-gutter-md translate-y-12">
+            <div class="hidden sm:block w-44 md:w-56 aspect-[3/4] rounded-2xl overflow-hidden bg-surface-elevated -rotate-12 translate-y-10 shrink-0 shadow-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVZumbNTk1vs5HrtKjz7PzLL5M55g7BD4ly3_E0z81eQLY83pa4glc2gT2XLixYmLKGEUF2ltbpvJm7QwcqPoNRE-559_C8FeC_VUr8DgLIpRdYSndplGcU8upSdxNuKe1zKtUPygjXmT7936g3jF8PzDwTVIio5BxaaAtYPr4uymEHayPXRQHbxenoQVLbXihe8tgjd-eKgbtQ2_S6lKgAzwY-QX6FOKSxdwuoLw-_ZIjN04Jnt5KSDc-dG4" alt="Public speaking booth session" class="w-full h-full object-cover" data-stitch-original-src="76b8c951f1107a26===../../images/program_speak_booth.jpg">
+            </div>
+            <div class="w-40 md:w-56 aspect-[3/4] rounded-2xl overflow-hidden bg-surface-elevated -rotate-6 translate-y-4 shrink-0 shadow-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPtU51QdyaTELbG0TCIh5PSchLMKTWErt3xy1SCN0mDw1hMiUGyPBNXmGdyQGlWC0t97aehyPWeBHvOZaPjdc1_d76Bnj0BUdRs5mSh1spIBNwxnRKe8FMGDjpEkhg7SxXVNYRR14PpHI25nGnmCu8EgNIHW16gnZvETJACQILComcFWdb0A-d-HO_vNhHo5FhSd56m9MlFzZt-wiNhn4TfmCn7w5rk0JVZ-cYtXHHP-DADNppd0XvoS6Bzot5lA" alt="Leadership mentorship circle" class="w-full h-full object-cover" data-stitch-original-src="ab70a4342f6c048e===../../images/pathway_professionals.jpg">
+            </div>
+            <div class="w-44 md:w-60 aspect-[3/4] rounded-2xl overflow-hidden bg-surface-elevated rotate-0 translate-y-0 z-10 shrink-0 shadow-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8mUiKRzh19M-KckFt3Iq6Icb91Xaxe0gdhzNKE42Bbv5xT50SPaUjjZ4G1To3_6kjSzDf_msEGTHcwS8Xjo69vkdOnti4j-Xx_NDCVyuu-V4ItzSUMdmTzHoZ-jR4P_cK2srLkmwWYJ4Jv1MzqtmkkDihO8upwkVrnhTwsHIoACgasBibUEZxfB6sFPAPHAneUkDYDLzv-l1T1_13ArMi5K0Qmu25oaKj0CqRsiGqW3rm0sfx54j3CCY" alt="InteractUp young founder portrait" class="w-full h-full object-cover" data-stitch-original-src="f9a3ddb062828c61===../../images/social_instagram.jpg">
+            </div>
+            <div class="w-40 md:w-56 aspect-[3/4] rounded-2xl overflow-hidden bg-surface-elevated rotate-6 translate-y-4 shrink-0 shadow-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfmHMmlmezWreT40UEf4Rb2J7CCeIIdFgLkXAzHVcijr5326k0X6b5nK5pVf6MU2vOc7qBsvvM8RTxlrFiBiVXtqsVOuWtiIRnGMllUBUtfp8To3Jb_nuMpY5jaeoXJF_707hx55h57JQZAJK-vkBLjo6qo8rhJEVxLfRC5_Zm8-EbwI7mKnmETQwbyIJAd7FH45vOyOvif-4GEOZE2NSU59_6eyjDn5-pyxSJHcMxR3Ggchs50I071ExHeYM" alt="Startup Lab pitch stage" class="w-full h-full object-cover" data-stitch-original-src="4fa1b80f1f7278fe===../../images/program_startup_lab.jpg">
+            </div>
+            <div class="hidden sm:block w-44 md:w-56 aspect-[3/4] rounded-2xl overflow-hidden bg-surface-elevated rotate-12 translate-y-10 shrink-0 shadow-2xl">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWNl5FRTZy9a-uEloXHLkfnYNA1WJX2YIgCii3b3H5PtJ-1WF8tO6RKiSx4Z5S6Vtc_Hgj4h2pvrIbKQN3qe56BM5Csp_qzt8mH_qrZg6voTXf7YpIoEhSasN1mIugo7B-wKyxse_2ljc7tC-UsfXbndTI-3NkVANzn4cnpnFS-oBQ4wYf29RAkNfMMCJfuXiv1H3s2HneCiXYJcJ4fbcy38eoRPw2uBDSYAOtje8zPL1jHo_56WXR0rg" alt="Founders workshop collaboration" class="w-full h-full object-cover" data-stitch-original-src="3eb77513167df613===../../images/pathway_startups.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. Monumental Editorial Footer -->
+    <footer class="bg-canvas pt-section-md border-t border-outline-subtle/50">
+      <div class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x">
+        <!-- 3-column minimal link row -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg py-gutter-xl text-center">
+          <a href="#join" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Get in touch</span>
+          </a>
+          <a href="#top" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Privacy Policy</span>
+          </a>
+          <a href="#top" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Terms of Use</span>
+          </a>
+        </div>
+
+        <!-- Thin bar with InteractUp logo on left and copyright centered -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 items-center gap-gutter-md py-gutter-lg border-t border-outline-subtle/40">
+          <div class="flex justify-center sm:justify-start">
+            <svg width="36" height="22" viewBox="0 0 44 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="text-on-canvas">
+              <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2.5"></circle>
+              <path d="M22 3C28.0751 3 33 7.92487 33 14C33 20.0751 28.0751 25 22 25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+              <circle cx="14" cy="14" r="4" fill="currentColor"></circle>
+              <path d="M38 6V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-muted-gray text-center">© 2026 InteractUp. All rights reserved.</p>
+          <div class="hidden sm:block"></div>
+        </div>
+      </div>
+
+      <!-- Giant edge-to-edge low-opacity dark-gray wordmark spanning 100% of viewport width -->
+      <div class="w-full overflow-hidden select-none pointer-events-none pt-gutter-sm">
+        <svg viewBox="0 0 1200 220" class="w-full h-auto block text-wordmark-gray opacity-70" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+          <text x="50%" y="190" text-anchor="middle" fill="currentColor" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-weight="800" font-size="225" letter-spacing="-0.04em">interactup</text>
+        </svg>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const programsBtn = document.getElementById('programs-menu-btn');
+      const programsMenu = document.getElementById('programs-dropdown');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+
+      if (programsBtn && programsMenu) {
+        programsBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isHidden = programsMenu.hasAttribute('hidden');
+          if (isHidden) {
+            programsMenu.removeAttribute('hidden');
+            programsBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            programsMenu.setAttribute('hidden', '');
+            programsBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        document.addEventListener('click', function () {
+          if (!programsMenu.hasAttribute('hidden')) {
+            programsMenu.setAttribute('hidden', '');
+            programsBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', function () {
+          const isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) {
+            mobileNav.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileNav.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

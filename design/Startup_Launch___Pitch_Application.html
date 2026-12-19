@@ -1,0 +1,359 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Startup Launch &amp; Pitch Application — InteractUp</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="63765299e0be1940===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#000000',
+        'on-canvas': '#FFFFFF',
+        'surface-elevated': '#0F0F12',
+        'on-surface-elevated': '#FFFFFF',
+        'muted-gray': '#A1A1AA',
+        'wordmark-gray': '#1F2937',
+        'outline-subtle': '#27272A',
+        'electric-purple': '#8B5CF6',
+        'on-electric-purple': '#000000',
+        'electric-purple-hover': '#A078FF',
+        'warm-solar-orange': '#F59E0B',
+        'on-warm-solar-orange': '#000000',
+        'warm-solar-orange-hover': '#FFB95F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-x': '48px',
+        'page-x-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['72px', { lineHeight: '76px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-hero-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.08em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'media-hover': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'media-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased selection:bg-electric-purple selection:text-on-electric-purple">
+  <div class="min-h-screen w-full overflow-x-hidden bg-canvas text-on-canvas">
+
+    <!-- Minimalist Top Navigation Bar (Shell Parity, "Startup Launch" highlighted) -->
+    <header class="sticky top-0 z-50 w-full bg-canvas/85 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <a href="../interactup-landing/InteractUpLanding.html" aria-label="InteractUp Home" class="inline-flex items-center gap-gutter-sm text-on-canvas focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-canvas rounded-sm">
+          <svg width="44" height="28" viewBox="0 0 44 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2.5"></circle>
+            <path d="M22 3C28.0751 3 33 7.92487 33 14C33 20.0751 28.0751 25 22 25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            <circle cx="14" cy="14" r="4" fill="currentColor"></circle>
+            <path d="M38 6V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../interactup-landing/InteractUpLanding.html" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Home Lounge</span>
+          </a>
+          <a href="../competition-detail/CompetitionDetail.html" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Programs ▾</span>
+          </a>
+          <a href="../competition-detail/CompetitionDetail.html" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Competitions</span>
+          </a>
+          <a href="../campus-directory/CampusDirectory.html" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Campuses</span>
+          </a>
+          <a href="#top" aria-current="page" class="font-label text-label-md text-electric-purple border-b-2 border-electric-purple pb-gutter-xs">
+            <span data-design-text-token="label-md">Startup Launch</span>
+          </a>
+          <a href="#pitch-form" class="font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Join Circle</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-elevated text-on-surface-elevated hover:bg-outline-subtle transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-nav" hidden class="lg:hidden px-page-x-mobile pb-gutter-lg bg-canvas border-b border-outline-subtle">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="../interactup-landing/InteractUpLanding.html" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Home Lounge</span></a>
+          <a href="../competition-detail/CompetitionDetail.html" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Competitions</span></a>
+          <a href="../campus-directory/CampusDirectory.html" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Campuses</span></a>
+          <a href="#top" class="font-label text-label-md text-electric-purple"><span data-design-text-token="label-md">Startup Launch</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Split-Screen Editorial Layout (40% Left / 60% Right) -->
+      <section class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-section-md">
+        <div class="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-gutter-xl items-start">
+
+          <!-- Left Side (40%): Editorial Pitch-Black Storytelling Column -->
+          <div class="flex flex-col gap-gutter-xl lg:pt-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-electric-purple">InteractUp Startup Lab</span>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-hero" class="font-display text-display-hero-mobile md:text-display-hero text-on-canvas text-balance">Pitch. Test. Scale Globally.</h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-gray text-pretty">InteractUp&#39;s Startup Lab is India&#39;s zero-equity global testing ground. Ship your MVP directly to 45+ campus circles, gather real user feedback, and pitch to active angel operators.</p>
+            </div>
+
+            <!-- 3 Clean Metric Callouts -->
+            <div class="flex flex-col gap-gutter-lg pt-gutter-md border-t border-outline-subtle">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-warm-solar-orange" aria-hidden="true">public</span>
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas">Global Pitching Summits</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">Monthly virtual &amp; city demo days across India, London, and Singapore.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-electric-purple" aria-hidden="true">groups</span>
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas tabular-nums">6,000+ Early Testers</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">Instant beta distribution across engaged students and young professionals.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-on-canvas" aria-hidden="true">handshake</span>
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-canvas">Founder &amp; Investor Network</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">Direct 1:1 office hours with operators, co-founders, and early-stage scouts.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side (60%): Multi-Step Onboarding Form Container -->
+          <div id="pitch-form" class="rounded-3xl bg-surface-elevated border border-outline-subtle p-gutter-xl md:p-section-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm mb-gutter-xl pb-gutter-lg border-b border-outline-subtle">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-electric-purple">Step 1 of 3: Venture Details</span>
+              <div class="flex items-center gap-gutter-xs" aria-hidden="true">
+                <span class="w-8 h-1.5 rounded-full bg-electric-purple"></span>
+                <span class="w-8 h-1.5 rounded-full bg-outline-subtle"></span>
+                <span class="w-8 h-1.5 rounded-full bg-outline-subtle"></span>
+              </div>
+            </div>
+
+            <form id="startup-pitch-form" class="flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="startup-name" class="font-label text-label-md text-on-surface-elevated">
+                    <span data-design-text-token="label-md">Startup / Idea Name</span>
+                  </label>
+                  <input id="startup-name" type="text" required placeholder="e.g., PulseCircle" class="w-full bg-canvas text-on-canvas placeholder:text-muted-gray font-body text-body-md px-gutter-md py-gutter-sm rounded-xl border border-outline-subtle focus:border-electric-purple focus:ring-0 focus:outline-none">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="founder-name" class="font-label text-label-md text-on-surface-elevated">
+                    <span data-design-text-token="label-md">Founder Name</span>
+                  </label>
+                  <input id="founder-name" type="text" required placeholder="e.g., Aarav Sharma" class="w-full bg-canvas text-on-canvas placeholder:text-muted-gray font-body text-body-md px-gutter-md py-gutter-sm rounded-xl border border-outline-subtle focus:border-electric-purple focus:ring-0 focus:outline-none">
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="campus-org" class="font-label text-label-md text-on-surface-elevated">
+                  <span data-design-text-token="label-md">Campus / Organization</span>
+                </label>
+                <input id="campus-org" type="text" required placeholder="e.g., IIT Delhi / Independent Builder" class="w-full bg-canvas text-on-canvas placeholder:text-muted-gray font-body text-body-md px-gutter-md py-gutter-sm rounded-xl border border-outline-subtle focus:border-electric-purple focus:ring-0 focus:outline-none">
+              </div>
+
+              <!-- Stage Selector Pills -->
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-elevated">Current Stage</span>
+                <div role="group" aria-label="Select venture stage" class="flex flex-wrap items-center gap-gutter-sm">
+                  <button type="button" data-stage="Idea" class="stage-pill bg-electric-purple text-on-electric-purple font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+                    <span data-design-text-token="label-md">Idea</span>
+                  </button>
+                  <button type="button" data-stage="MVP" class="stage-pill bg-canvas text-muted-gray hover:text-on-canvas border border-outline-subtle font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+                    <span data-design-text-token="label-md">MVP</span>
+                  </button>
+                  <button type="button" data-stage="Early Traction" class="stage-pill bg-canvas text-muted-gray hover:text-on-canvas border border-outline-subtle font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+                    <span data-design-text-token="label-md">Early Traction</span>
+                  </button>
+                  <button type="button" data-stage="Scaling" class="stage-pill bg-canvas text-muted-gray hover:text-on-canvas border border-outline-subtle font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+                    <span data-design-text-token="label-md">Scaling</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="deck-link" class="font-label text-label-md text-on-surface-elevated">
+                  <span data-design-text-token="label-md">Pitch Deck Link</span>
+                </label>
+                <input id="deck-link" type="url" placeholder="https://docsend.com/view/..." class="w-full bg-canvas text-on-canvas placeholder:text-muted-gray font-body text-body-md px-gutter-md py-gutter-sm rounded-xl border border-outline-subtle focus:border-electric-purple focus:ring-0 focus:outline-none">
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="one-line-pitch" class="font-label text-label-md text-on-surface-elevated">
+                  <span data-design-text-token="label-md">One-Line Pitch</span>
+                </label>
+                <textarea id="one-line-pitch" rows="3" required placeholder="Describe the problem you solve and who it is for in one crisp sentence..." class="w-full bg-canvas text-on-canvas placeholder:text-muted-gray font-body text-body-md px-gutter-md py-gutter-sm rounded-xl border border-outline-subtle focus:border-electric-purple focus:ring-0 focus:outline-none"></textarea>
+              </div>
+
+              <div class="pt-gutter-sm flex flex-col gap-gutter-md">
+                <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-warm-solar-orange hover:bg-warm-solar-orange-hover text-on-warm-solar-orange font-label text-label-md px-gutter-xl py-gutter-md rounded-full transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span data-design-text-token="label-md">Submit Pitch Application →</span>
+                </button>
+
+                <p id="pitch-success" hidden data-design-text-token="body-md" class="font-body text-body-md text-electric-purple text-center">
+                  Application received for Startup Lab Review. Our summit team will reach out within 48 hours.
+                </p>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Monumental Editorial Footer (Shell Parity) -->
+    <footer class="bg-canvas pt-section-md border-t border-outline-subtle/50">
+      <div class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg py-gutter-xl text-center">
+          <a href="#pitch-form" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Get in touch</span>
+          </a>
+          <a href="#top" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Privacy Policy</span>
+          </a>
+          <a href="#top" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Terms of Use</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 items-center gap-gutter-md py-gutter-lg border-t border-outline-subtle/40">
+          <div class="flex justify-center sm:justify-start">
+            <svg width="36" height="22" viewBox="0 0 44 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="text-on-canvas">
+              <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2.5"></circle>
+              <path d="M22 3C28.0751 3 33 7.92487 33 14C33 20.0751 28.0751 25 22 25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+              <circle cx="14" cy="14" r="4" fill="currentColor"></circle>
+              <path d="M38 6V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-muted-gray text-center">© 2026 InteractUp. All rights reserved.</p>
+          <div class="hidden sm:block"></div>
+        </div>
+      </div>
+
+      <div class="w-full overflow-hidden select-none pointer-events-none pt-gutter-sm">
+        <svg viewBox="0 0 1200 220" class="w-full h-auto block text-wordmark-gray opacity-70" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+          <text x="50%" y="190" text-anchor="middle" fill="currentColor" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-weight="800" font-size="225" letter-spacing="-0.04em">interactup</text>
+        </svg>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', function () {
+          const isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) {
+            mobileNav.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileNav.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const stagePills = document.querySelectorAll('.stage-pill');
+      stagePills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          stagePills.forEach(function (p) {
+            p.classList.remove('bg-electric-purple', 'text-on-electric-purple');
+            p.classList.add('bg-canvas', 'text-muted-gray', 'border', 'border-outline-subtle');
+          });
+          pill.classList.add('bg-electric-purple', 'text-on-electric-purple');
+          pill.classList.remove('bg-canvas', 'text-muted-gray', 'border', 'border-outline-subtle');
+        });
+      });
+
+      const form = document.getElementById('startup-pitch-form');
+      const successMsg = document.getElementById('pitch-success');
+      if (form && successMsg) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          successMsg.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

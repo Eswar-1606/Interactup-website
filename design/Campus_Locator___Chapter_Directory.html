@@ -1,0 +1,569 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InteractUp — 45+ Campuses. One Movement.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="63765299e0be1940===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'canvas': '#000000',
+        'on-canvas': '#FFFFFF',
+        'surface-elevated': '#0F0F12',
+        'on-surface-elevated': '#FFFFFF',
+        'muted-gray': '#A1A1AA',
+        'wordmark-gray': '#1F2937',
+        'outline-subtle': '#27272A',
+        'electric-purple': '#8B5CF6',
+        'on-electric-purple': '#000000',
+        'electric-purple-hover': '#A078FF',
+        'warm-solar-orange': '#F59E0B',
+        'on-warm-solar-orange': '#000000',
+        'warm-solar-orange-hover': '#FFB95F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-x': '48px',
+        'page-x-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['72px', { lineHeight: '76px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-hero-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.03em', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.08em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'media-hover': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'media-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-canvas text-on-canvas font-body antialiased selection:bg-electric-purple selection:text-on-electric-purple">
+  <div class="min-h-screen w-full overflow-x-hidden bg-canvas text-on-canvas">
+
+    <!-- Minimalist Top Navigation Bar (Shell Parity, "Campuses" highlighted) -->
+    <header class="sticky top-0 z-50 w-full bg-canvas/85 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <a href="../interactup-landing/InteractUpLanding.html" aria-label="InteractUp Home" class="inline-flex items-center gap-gutter-sm text-on-canvas focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-canvas rounded-sm">
+          <svg width="44" height="28" viewBox="0 0 44 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2.5"></circle>
+            <path d="M22 3C28.0751 3 33 7.92487 33 14C33 20.0751 28.0751 25 22 25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            <circle cx="14" cy="14" r="4" fill="currentColor"></circle>
+            <path d="M38 6V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+          </svg>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../interactup-landing/InteractUpLanding.html" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Home Lounge</span>
+          </a>
+          <a href="../competition-detail/CompetitionDetail.html" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Programs ▾</span>
+          </a>
+          <a href="../competition-detail/CompetitionDetail.html" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Competitions</span>
+          </a>
+          <a href="#top" aria-current="page" class="font-label text-label-md text-electric-purple border-b-2 border-electric-purple pb-gutter-xs">
+            <span data-design-text-token="label-md">Campuses</span>
+          </a>
+          <a href="../startup-launch/StartupLaunch.html" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Startup Launch</span>
+          </a>
+          <a href="#start-chapter" class="font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Join Circle</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-elevated text-on-surface-elevated hover:bg-outline-subtle transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-nav" hidden class="lg:hidden px-page-x-mobile pb-gutter-lg bg-canvas border-b border-outline-subtle">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="../interactup-landing/InteractUpLanding.html" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Home Lounge</span></a>
+          <a href="../competition-detail/CompetitionDetail.html" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Competitions</span></a>
+          <a href="#top" class="font-label text-label-md text-electric-purple"><span data-design-text-token="label-md">Campuses</span></a>
+          <a href="../startup-launch/StartupLaunch.html" class="font-label text-label-md text-on-canvas"><span data-design-text-token="label-md">Startup Launch</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 1. Hero Header + Interactive Search & Filter Bar -->
+      <section class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x pt-section-md pb-gutter-xl">
+        <div class="max-w-4xl flex flex-col gap-gutter-md mb-gutter-xl">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-hero" class="font-display text-display-hero-mobile md:text-display-hero text-on-canvas text-balance">45+ Campuses. One Movement.</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-gray text-pretty max-w-2xl">Find your local InteractUp circle across India&#39;s top engineering, management, and liberal arts institutions—or connect with our global diaspora chapters.</p>
+        </div>
+
+        <!-- Dark Search & Filter Bar -->
+        <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-gutter-md p-gutter-md rounded-2xl bg-surface-elevated border border-outline-subtle">
+          <div class="relative flex-1 flex items-center">
+            <span class="material-symbols-outlined text-muted-gray absolute left-gutter-md" aria-hidden="true">search</span>
+            <input id="campus-search" type="text" placeholder="Search by college or city (e.g., Delhi, Durgapur, Bengaluru)..." aria-label="Search chapters by college or city" class="w-full bg-canvas text-on-canvas placeholder:text-muted-gray font-body text-body-md pl-12 pr-gutter-md py-gutter-sm rounded-xl border border-outline-subtle focus:border-electric-purple focus:ring-0 focus:outline-none">
+          </div>
+
+          <div role="group" aria-label="Filter chapters by region" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-region="all" class="region-pill bg-electric-purple text-on-electric-purple font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">All Regions</span>
+            </button>
+            <button type="button" data-region="north" class="region-pill bg-canvas text-muted-gray hover:text-on-canvas border border-outline-subtle font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">North</span>
+            </button>
+            <button type="button" data-region="south" class="region-pill bg-canvas text-muted-gray hover:text-on-canvas border border-outline-subtle font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">South</span>
+            </button>
+            <button type="button" data-region="east" class="region-pill bg-canvas text-muted-gray hover:text-on-canvas border border-outline-subtle font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">East</span>
+            </button>
+            <button type="button" data-region="west" class="region-pill bg-canvas text-muted-gray hover:text-on-canvas border border-outline-subtle font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">West</span>
+            </button>
+            <button type="button" data-region="global" class="region-pill bg-canvas text-muted-gray hover:text-on-canvas border border-outline-subtle font-label text-label-md px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change cursor-pointer">
+              <span data-design-text-token="label-md">Global</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Featured Visual: Sleek Dark-Mode Minimalist India & Global Network Map -->
+      <section aria-label="Chapter Network Map" class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-gutter-lg">
+        <div class="relative rounded-3xl bg-canvas border border-wordmark-gray overflow-hidden p-gutter-lg md:p-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-canvas">Live Chapter Constellation</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">Active campus hubs &amp; global speaker circles</p>
+            </div>
+            <div class="flex items-center gap-gutter-lg">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-electric-purple"></span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-muted-gray uppercase">Indian Campuses</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-warm-solar-orange"></span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-muted-gray uppercase">Global Hubs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Minimalist Vector Network Visualization -->
+          <div class="w-full rounded-2xl bg-surface-elevated/50 border border-outline-subtle/60 overflow-hidden">
+            <svg viewBox="0 0 1100 420" class="w-full h-auto block" role="img" aria-label="Network map connecting India campus chapters and global hubs">
+              <defs>
+                <radialGradient id="purpleGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.65"></stop>
+                  <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"></stop>
+                </radialGradient>
+                <radialGradient id="orangeGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.7"></stop>
+                  <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"></stop>
+                </radialGradient>
+              </defs>
+
+              <!-- Subtle Latitude/Longitude Grid -->
+              <g stroke="#1F2937" stroke-width="1" stroke-dasharray="4 6" opacity="0.45">
+                <line x1="0" y1="105" x2="1100" y2="105"></line>
+                <line x1="0" y1="210" x2="1100" y2="210"></line>
+                <line x1="0" y1="315" x2="1100" y2="315"></line>
+                <line x1="220" y1="0" x2="220" y2="420"></line>
+                <line x1="440" y1="0" x2="440" y2="420"></line>
+                <line x1="660" y1="0" x2="660" y2="420"></line>
+                <line x1="880" y1="0" x2="880" y2="420"></line>
+              </g>
+
+              <!-- Stylized Minimalist India & Global Silhouette Arcs -->
+              <path d="M460 72 L520 56 L585 95 L615 155 L645 190 L590 250 L545 345 L510 385 L475 320 L435 245 L410 175 L445 115 Z" fill="#0F0F12" stroke="#27272A" stroke-width="1.5"></path>
+
+              <!-- Network Connection Lines -->
+              <g stroke="#27272A" stroke-width="1.5">
+                <line x1="495" y1="125" x2="595" y2="185"></line>
+                <line x1="495" y1="125" x2="465" y2="165"></line>
+                <line x1="465" y1="165" x2="515" y2="310"></line>
+                <line x1="595" y1="185" x2="515" y2="310"></line>
+                <line x1="495" y1="125" x2="195" y2="115" stroke-dasharray="5 5"></line>
+                <line x1="595" y1="185" x2="865" y2="245" stroke-dasharray="5 5"></line>
+                <line x1="515" y1="310" x2="865" y2="245" stroke-dasharray="5 5"></line>
+              </g>
+
+              <!-- Glowing Nodes: Indian Campuses (Electric Purple) -->
+              <!-- IIT Delhi -->
+              <circle cx="495" cy="125" r="24" fill="url(#purpleGlow)"></circle>
+              <circle cx="495" cy="125" r="6" fill="#8B5CF6"></circle>
+              <text x="508" y="121" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600">IIT Delhi</text>
+              <text x="508" y="136" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="10">North Hub · 420+ members</text>
+
+              <!-- BITS Pilani -->
+              <circle cx="465" cy="165" r="18" fill="url(#purpleGlow)"></circle>
+              <circle cx="465" cy="165" r="5" fill="#8B5CF6"></circle>
+              <text x="342" y="168" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600">BITS Pilani</text>
+
+              <!-- NIT Durgapur -->
+              <circle cx="595" cy="185" r="24" fill="url(#purpleGlow)"></circle>
+              <circle cx="595" cy="185" r="6" fill="#8B5CF6"></circle>
+              <text x="610" y="182" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600">NIT Durgapur</text>
+              <text x="610" y="196" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="10">East Hub · 380+ members</text>
+
+              <!-- Christ & IIM Bangalore -->
+              <circle cx="515" cy="310" r="26" fill="url(#purpleGlow)"></circle>
+              <circle cx="515" cy="310" r="6" fill="#8B5CF6"></circle>
+              <text x="530" y="308" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600">Bengaluru Cluster</text>
+              <text x="530" y="322" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="10">Christ Univ &amp; IIMB · 610+ members</text>
+
+              <!-- Glowing Nodes: Global Hubs (Warm Solar Orange) -->
+              <!-- London -->
+              <circle cx="195" cy="115" r="24" fill="url(#orangeGlow)"></circle>
+              <circle cx="195" cy="115" r="6" fill="#F59E0B"></circle>
+              <text x="210" y="112" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600">London Global Circle</text>
+              <text x="210" y="126" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="10">UK &amp; Europe Diaspora</text>
+
+              <!-- Singapore -->
+              <circle cx="865" cy="245" r="24" fill="url(#orangeGlow)"></circle>
+              <circle cx="865" cy="245" r="6" fill="#F59E0B"></circle>
+              <text x="880" y="242" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600">Singapore &amp; APAC</text>
+              <text x="880" y="256" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="10">Global Meets Node</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Chapter Directory Grid (3-column) -->
+      <section aria-label="Chapter Directory" class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-section-md">
+        <div class="flex items-baseline justify-between gap-gutter-md mb-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-canvas">Active Chapters</h2>
+          <span id="chapter-count" data-design-text-token="label-md" class="font-label text-label-md text-muted-gray tabular-nums">Showing 6 featured chapters</span>
+        </div>
+
+        <div id="chapter-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Card 1: NIT Durgapur -->
+          <article data-chapter data-region="east" data-search="nit durgapur west bengal east" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col justify-between rounded-2xl bg-surface-elevated border border-wordmark-gray overflow-hidden h-full">
+            <div>
+              <div class="aspect-video overflow-hidden bg-canvas">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAY8o1qa_dQ2HA52FVEMduFVBLDPm9WEMeATJC8Vto2eAPcAY2rA0mWE62qeTFewUZRJMtux_LSS6uaRNf6cQjGcOzeCwk4tgEjPQATObW5rHKJL1vjUEPhcRzGBuRZEyoVvIvD-E4DBqEQssh4uGtSeJ9AaHJi_B4oqFy4PBQSPrY6d57oGeeHECjM7MA8K4cRbwAypvAOGdlGsAmh3zF7RIMx8bZL_eazw7XHeUoeDOCp4HtdRNZtIpDknjE" alt="NIT Durgapur campus courtyard at dusk" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="b311defa1221d295===../../images/campus_nit_durgapur.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-canvas text-electric-purple-hover border border-outline-subtle px-gutter-sm py-gutter-xs rounded-full tabular-nums">380+ Members</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-solar-orange">Speak Booth · Dec 21</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-elevated">NIT Durgapur Chapter</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">Durgapur, West Bengal · East Region</p>
+                </header>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg">
+              <a href="../competition-detail/CompetitionDetail.html" class="inline-flex items-center font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Chapter →</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 2: IIT Delhi -->
+          <article data-chapter data-region="north" data-search="iit delhi new delhi north" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col justify-between rounded-2xl bg-surface-elevated border border-wordmark-gray overflow-hidden h-full">
+            <div>
+              <div class="aspect-video overflow-hidden bg-canvas">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrApfP_sg47CGtfquqYT5EK5mnju34FMsWFyB7tVdl6NfmxBGRuHSGDM7DWtL3J2jESR3jVt99_THposYV6H1NiccvRHK-_jUjOtzsYVcqn0g4u_MZD_FBcpbWPpB0er_Wp7oH1pLD78JSPKsWjdOHTsWLfqMGIUCBk3GUv-JGjj93oPRJiR8QR0ty2keCHsyCD_DU3BBxasgLtcWiJRgXEx0JGbGXUFFEl6e6t_LktncC8l52BtIkEoa84" alt="IIT Delhi innovation hub exterior at night" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="18e28375f42dd966===../../images/campus_iit_delhi.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-canvas text-electric-purple-hover border border-outline-subtle px-gutter-sm py-gutter-xs rounded-full tabular-nums">420+ Members</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-solar-orange">Startup Pitch · Jan 04</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-elevated">IIT Delhi Chapter</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">New Delhi · North Region</p>
+                </header>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg">
+              <a href="../competition-detail/CompetitionDetail.html" class="inline-flex items-center font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Chapter →</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 3: Christ University -->
+          <article data-chapter data-region="south" data-search="christ university bengaluru bangalore south" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col justify-between rounded-2xl bg-surface-elevated border border-wordmark-gray overflow-hidden h-full">
+            <div>
+              <div class="aspect-video overflow-hidden bg-canvas">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJVO7GyMtBVEJhfrl31pn5huec70Kt03GdXqUIDbwE8kg4s61uz_D1kgQb7BpFnVTTrSbOTTa_ICsopGnboKTXiLZRa_TES_h-61fZTuoW9h8DdeeI4I1KymgdePMqJpJRCX21R1pwJRqPHncWMUW3b3IQmYjLxwx-Ipb0rRp9MROsvTF7QMBhx3FI8o51aFzLpvqOK6j4b6DNoHSDrnqTg513ZqGQfXr57rgPxVY-WimknoSy8Q" alt="Christ University Bengaluru campus quad at evening" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="95feb5b521fb0063===../../images/campus_christ.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-canvas text-electric-purple-hover border border-outline-subtle px-gutter-sm py-gutter-xs rounded-full tabular-nums">350+ Members</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-solar-orange">Debate Open · Dec 28</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-elevated">Christ University Chapter</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">Bengaluru, Karnataka · South Region</p>
+                </header>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg">
+              <a href="../competition-detail/CompetitionDetail.html" class="inline-flex items-center font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Chapter →</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 4: BITS Pilani -->
+          <article data-chapter data-region="west" data-search="bits pilani rajasthan west" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col justify-between rounded-2xl bg-surface-elevated border border-wordmark-gray overflow-hidden h-full">
+            <div>
+              <div class="aspect-video overflow-hidden bg-canvas">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAW5I3cnfB8BAQ8Iqn8JqlrPM94ClvL65sRxGrJEY0Hvz9Wd1AirQgoMY6xjFVgnZNjaE2bTIFYTJ_okIuTnnIEwzbz_or2HMRyWLPS1PEMNzsVEznKnet1gUBzwyHIVqUUeOPPT8boWZ5lhjmbd4QuTUKs8K4GVs64sa1tcrE1Glx-h_p3j6cG5O8D6vXUKYjd5a7Is7hBmjp2toXNLSh_ZXg_My8fXvhFA8A7fQ73GXTz93-iuZg8DYkVCw" alt="BITS Pilani sandstone colonnade at twilight" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="0e11f28787ad711e===../../images/campus_bits_pilani.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-canvas text-electric-purple-hover border border-outline-subtle px-gutter-sm py-gutter-xs rounded-full tabular-nums">290+ Members</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-solar-orange">Founder Mixer · Jan 10</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-elevated">BITS Pilani Chapter</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">Pilani, Rajasthan · West Region</p>
+                </header>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg">
+              <a href="../competition-detail/CompetitionDetail.html" class="inline-flex items-center font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Chapter →</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 5: IIM Bangalore -->
+          <article data-chapter data-region="south" data-search="iim bangalore bengaluru south" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col justify-between rounded-2xl bg-surface-elevated border border-wordmark-gray overflow-hidden h-full">
+            <div>
+              <div class="aspect-video overflow-hidden bg-canvas">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBn-rATO51N5Wthuqr6dRNIqGva0M3AchpZuM3PuPOprLlk0kiBgmnuGv_yBJnN_LmeQskxuI9OgW-JEzpNFRNgeDoFrlQH4mSjdBk1BINtvDSkngTQp5_EBa71UYrswDTuCSJDHh1amvlm7ypxqDhiEXBp_Wkfn_hkbhIzQzl8UKSz5MkIhaPW_TfS_iNdgAl0RRWSBiP3gwb9QpZ4WkQZHVj0ELC5fA07GVnz5eGixH_DzCo7fhwds5Vx7mOx" alt="IIM Bangalore stone architecture at night" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="6fcd090d7a11bcf2===../../images/campus_iim_bangalore.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-canvas text-electric-purple-hover border border-outline-subtle px-gutter-sm py-gutter-xs rounded-full tabular-nums">260+ Members</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-solar-orange">Case Sprint · Jan 14</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-elevated">IIM Bangalore Chapter</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">Bengaluru, Karnataka · South Region</p>
+                </header>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg">
+              <a href="../competition-detail/CompetitionDetail.html" class="inline-flex items-center font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Chapter →</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 6: London Global Circle -->
+          <article data-chapter data-region="global" data-search="london global circle uk europe" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col justify-between rounded-2xl bg-surface-elevated border border-wordmark-gray overflow-hidden h-full">
+            <div>
+              <div class="aspect-video overflow-hidden bg-canvas">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEQNZBmZT8u9AgDcdqhJrQ9uEOfREU_wGMW2A8P3A0SPJT5uIibG1aW0jkNcRUJifHFIxr-XcMz5hcAaIgu1XSsCyFeG-joyfUCI-Nyhb6E1Q53uCQ_lOD9A3ZkQzhjVSR6RydmAcASvqAlyTvoKpNGuzHeKFVEl_WutngULQxVGzSACPnnE_3SjJ56wdqVujK1KjhdlO6MPbyDCgGLCmhxAeJ1LvOTYLsder4s3XhSMn0QlYwgMQQvbXhRLOB" alt="London Global Circle terrace at night" class="w-full h-full object-cover transition-transform duration-media-hover ease-media-hover group-hover:scale-105" data-stitch-original-src="539e75e0558a3303===../../images/campus_london_global.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-canvas text-electric-purple-hover border border-outline-subtle px-gutter-sm py-gutter-xs rounded-full tabular-nums">190+ Members</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-warm-solar-orange">Global Meet · Jan 18</span>
+                </div>
+                <header>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-elevated">London Global Circle</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-muted-gray">London, United Kingdom · Global</p>
+                </header>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg">
+              <a href="../competition-detail/CompetitionDetail.html" class="inline-flex items-center font-label text-label-md text-on-canvas hover:text-electric-purple transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Chapter →</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+
+        <p id="empty-chapters" hidden class="text-center font-body text-body-lg text-muted-gray py-section-md">No chapters match that filter yet — start one on your campus below.</p>
+      </section>
+
+      <!-- 4. Bottom Banner: Compact Editorial CTA Block -->
+      <section id="start-chapter" class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x py-section-md">
+        <div class="rounded-3xl bg-surface-elevated border border-outline-subtle p-gutter-xl md:p-section-md flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-canvas">Don&#39;t see your college?</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-muted-gray">Launch a 100% free InteractUp chapter and bring Speak Booth and Startup Lab to your campus.</p>
+          </div>
+          <a href="../startup-launch/StartupLaunch.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-warm-solar-orange hover:bg-warm-solar-orange-hover text-on-warm-solar-orange font-label text-label-md px-gutter-xl py-gutter-md rounded-full transition-colors duration-state-change ease-state-change shrink-0">
+            <span data-design-text-token="label-md">Start a Campus Chapter →</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Monumental Editorial Footer (Shell Parity) -->
+    <footer class="bg-canvas pt-section-md border-t border-outline-subtle/50">
+      <div class="max-w-7xl mx-auto px-page-x-mobile md:px-page-x">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg py-gutter-xl text-center">
+          <a href="#start-chapter" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Get in touch</span>
+          </a>
+          <a href="#top" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Privacy Policy</span>
+          </a>
+          <a href="#top" class="font-label text-label-md text-on-canvas hover:text-muted-gray transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Terms of Use</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 items-center gap-gutter-md py-gutter-lg border-t border-outline-subtle/40">
+          <div class="flex justify-center sm:justify-start">
+            <svg width="36" height="22" viewBox="0 0 44 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="text-on-canvas">
+              <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2.5"></circle>
+              <path d="M22 3C28.0751 3 33 7.92487 33 14C33 20.0751 28.0751 25 22 25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+              <circle cx="14" cy="14" r="4" fill="currentColor"></circle>
+              <path d="M38 6V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-muted-gray text-center">© 2026 InteractUp. All rights reserved.</p>
+          <div class="hidden sm:block"></div>
+        </div>
+      </div>
+
+      <div class="w-full overflow-hidden select-none pointer-events-none pt-gutter-sm">
+        <svg viewBox="0 0 1200 220" class="w-full h-auto block text-wordmark-gray opacity-70" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+          <text x="50%" y="190" text-anchor="middle" fill="currentColor" font-family="&#39;Plus Jakarta Sans&#39;, sans-serif" font-weight="800" font-size="225" letter-spacing="-0.04em">interactup</text>
+        </svg>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', function () {
+          const isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) {
+            mobileNav.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileNav.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const searchInput = document.getElementById('campus-search');
+      const pills = document.querySelectorAll('.region-pill');
+      const cards = document.querySelectorAll('[data-chapter]');
+      const countEl = document.getElementById('chapter-count');
+      const emptyEl = document.getElementById('empty-chapters');
+      let activeRegion = 'all';
+
+      function filterChapters() {
+        const query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        let visible = 0;
+        cards.forEach(function (card) {
+          const region = card.getAttribute('data-region');
+          const haystack = card.getAttribute('data-search') || '';
+          const matchesRegion = activeRegion === 'all' || region === activeRegion;
+          const matchesQuery = !query || haystack.includes(query);
+          if (matchesRegion && matchesQuery) {
+            card.removeAttribute('hidden');
+            visible += 1;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+        if (countEl) {
+          countEl.textContent = 'Showing ' + visible + (visible === 1 ? ' chapter' : ' chapters');
+        }
+        if (emptyEl) {
+          if (visible === 0) emptyEl.removeAttribute('hidden');
+          else emptyEl.setAttribute('hidden', '');
+        }
+      }
+
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          activeRegion = pill.getAttribute('data-region');
+          pills.forEach(function (p) {
+            p.classList.remove('bg-electric-purple', 'text-on-electric-purple');
+            p.classList.add('bg-canvas', 'text-muted-gray', 'border', 'border-outline-subtle');
+          });
+          pill.classList.add('bg-electric-purple', 'text-on-electric-purple');
+          pill.classList.remove('bg-canvas', 'text-muted-gray', 'border', 'border-outline-subtle');
+          filterChapters();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', filterChapters);
+      }
+    })();
+  </script>
+
+
+</body></html>
